@@ -14,7 +14,7 @@ global.CustomEvent = class CustomEvent extends Event {
 process.env.RPC_URL = "https://dev-ethereum-node.rarible.com"
 process.env.SDK_ENV = "dev-ethereum"
 
-process.env.RARIBLE_API_KEY = "4df39770-4e14-42ce-87d8-27e6d0b68167"
+process.env.RARIBLE_API_KEY = process.env.RARIBLE_API_KEY || "your-api-key"
 
 process.env.POLYGON_SDK_ENV = "dev-polygon"
 process.env.POLYGON_API_URL = "https://dev-polygon-api.rarible.org"

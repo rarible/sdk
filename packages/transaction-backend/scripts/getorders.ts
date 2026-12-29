@@ -2,7 +2,7 @@ import axios from "axios"
 
 async function getOrderData() {
   const apiUrl = "https://polygon-api.rarible.org/v0.1/order/orders/sell/byCollectionAndByStatus"
-  const apiKey = "4df39770-4e14-42ce-87d8-27e6d0b68167" // Replace with your actual API key
+  const apiKey = process.env.RARIBLE_API_KEY // Get a free key at https://api.rarible.org/dashboard
   const collectionAddress = "0x179f99618419c4103813dcd09e76e2e7588705fd"
   const platform = "RARIBLE"
   const continuation = "" // You can set this if you have a continuation token
